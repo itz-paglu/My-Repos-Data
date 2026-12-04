@@ -1,10 +1,10 @@
 {
   "itz-paglu/premium-like-api": {
-    "status": "\u2705 667 tokens (53%)",
-    "last_run": "2026-12-03 21:01:01",
-    "next_run": "2026-12-04 04:01:01",
-    "last_success": 667,
-    "last_failed": 589,
+    "status": "\u2705 670 tokens (53%)",
+    "last_run": "2026-12-04 04:21:01",
+    "next_run": "2026-12-04 11:21:01",
+    "last_success": 670,
+    "last_failed": 588,
     "db_tokens_enabled": true,
     "uidpass_files": [
       "bd",
