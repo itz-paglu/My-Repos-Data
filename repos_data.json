@@ -5,7 +5,7 @@
     "next_run": "2026-12-16 09:33:09",
     "last_success": 759,
     "last_failed": 700,
-    "db_tokens_enabled": true,
+    "db_tokens_enabled": false,
     "uidpass_files": [
       "bd",
       "br",
